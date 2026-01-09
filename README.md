@@ -4,19 +4,17 @@
 
 Team Lead at [ai4lex](https://casemanager.sapient-ia.it/) building production SaaS platforms for law firms serving real users. Currently developing AI agents for contract management.
 
-### **⚠️ Note: Access to my original GitHub account was lost. This account was created in 2024. Many more projects from my earlier work are on the original account.**
-
 ## 💼 Experience
 
 - **Team Lead @ ai4lex** - Deployed production app with real users, architected from Django to Golang + Next.js
 - **Co-Founder @ Artifin** - Built AI assistant for accountants, successful exit to SF company
-- **Software Developer @ Avidii** - Native Android app development
+- **Software Developer @ Avidii** - Developed native Android app along with backend APIs
 
 ## 🛠️ Stack
 
 **Core:** Golang • Next.js • TypeScript • Python • Android (Kotlin)
 
-**AI/ML:** LLM Agents • RAG • GraphRAG • Neural Networks fundamentals
+**AI/ML:** LLM Agents • RAG • GraphRAG • Neural Networks
 
 **Blockchain:** Solana • Rust • Anchor
 
@@ -31,3 +29,5 @@ Team Lead at [ai4lex](https://casemanager.sapient-ia.it/) building production Sa
 ---
 
 *Building systems that matter. One commit at a time.*
+
+### **⚠️ Note: Access to my original GitHub account was lost. This account was created in 2024. Many more projects from my earlier work are on the original account.**
