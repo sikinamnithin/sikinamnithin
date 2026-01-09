@@ -1,0 +1,10 @@
+# Core dependencies
+langchain>=0.3.0
+langchain-google-vertexai>=2.0.0
+langgraph>=0.2.0
+google-auth>=2.34.0
+python-dotenv>=1.0.0
+qdrant-client>=1.7.0
+
+# Optional - for internet search
+duckduckgo-search>=6.0.0
