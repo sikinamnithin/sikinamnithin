@@ -8,6 +8,7 @@ Team Lead at [ai4lex](https://casemanager.sapient-ia.it/) building production Sa
 
 - **Team Lead @ ai4lex** - Deployed production app with real users, architected from Django to Golang + Next.js
 - **Co-Founder @ Artifin** - Built AI assistant for accountants, successful exit to SF company
+- **Freelance Developer @ Freelancer.com** - Delivered projects for various clients
 - **Software Developer @ Avidii** - Developed native Android app along with backend APIs
 
 ## 🛠️ Stack
